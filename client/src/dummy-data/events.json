@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "event_date": "2025-06-10",
+    "title": "Birthday Party",
+    "location": "Budapest",
+    "note": "Bring a cake!"
+  },
+  {
+    "id": 2,
+    "event_date": "2025-06-15",
+    "title": "Workshop",
+    "location": "ELTE Campus",
+    "note": "Bring your laptop."
+  },
+  {
+    "id": 3,
+    "event_date": "2025-06-20",
+    "title": "Team Meeting",
+    "location": "Online (Zoom)",
+    "note": "Prepare project updates."
+  },
+  {
+    "id": 4,
+    "event_date": "2025-07-01",
+    "title": "Hackathon",
+    "location": "Tech Hub",
+    "note": "Form teams and build!"
+  },
+  {
+    "id": 5,
+    "event_date": "2025-07-10",
+    "title": "Summer Picnic",
+    "location": "City Park",
+    "note": "Bring drinks and games."
+  }
+]
